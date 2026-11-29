@@ -263,6 +263,7 @@ algorithms, knowledgebase and AI technology.
 
 * [DocumentCloud](https://www.documentcloud.org) - Platform for analyzing, annotating, and publishing documents.
 * [Epstein Exposed](https://epsteinexposed.com) - Comprehensive searchable database of 2M+ DOJ Epstein case documents, 1,700+ persons, flight logs, emails, and network graph visualization.
+* [Epstein Files Text Archive](https://epsteind.com/) - Full-text search of 930,000+ documents from the DOJ Epstein Library, with links to the original PDFs.
 * [Free Full PDF](https://www.freefullpdf.com)
 * [Offshore Leak Database](https://offshoreleaks.icij.org)
 * [RECAP Archive](https://www.courtlistener.com/recap/) - Public archive of PACER court documents.
