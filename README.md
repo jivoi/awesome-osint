@@ -671,6 +671,7 @@ algorithms, knowledgebase and AI technology.
 * [user-scanner](https://github.com/kaifcodec/user-scanner.git) — Check a username's presence across dev/social/gaming/creator site
 * [User Search](https://www.usersearch.org) - Find someone by username, email, phone number or picture across Social Networks, Dating Sites, Forums, Crypto Forums, Chat Sites and Blogs, 3000+ sites Supported!
 * [User Searcher](https://www.user-searcher.com) - User-Searcher is a powerful and free tool to help you search username in 2000+ websites.
+* [Unlockr](https://github.com/pepperlinux/unlockr) - Search a username through 500+ Websites, It Uses a 3 Check vote system to check if a username actually exists accurately, With Results you can trust. 
 * [WhatsMyName](https://whatsmyname.app/) - check for usernames across many different platforms.
 
 
