@@ -75,7 +75,7 @@ Happy hacking and hunting 🧙‍♂️
  - [Social Network Analysis](#-social-network-analysis)
  - [Privacy and Encryption Tools](#-privacy-and-encryption-tools)
  - [DNS](#-dns)
- - [Agentic and LLM OSINT Tools](#agentic-and-llm-osint-tools)
+ - [Agentic and LLM OSINT Tools](#-agentic-and-llm-osint-tools)
  - [Maritime](#-maritime)
  - [Threat Intelligence](#-threat-intelligence)
  - [Gaming Platforms](#-gaming-platforms)
