@@ -1267,6 +1267,7 @@ algorithms, knowledgebase and AI technology.
 * [Inshorts](https://www.inshorts.com)
 * [Newsinshorts](https://newsinshorts.com)
 * [Nod](https://get-nod.com)
+* [PrismIntel](https://prismintel.app) - Compares how Western, Eurasian, regional and Global South outlets cover the same event, with cited sources. 
 * [Reeder](https://reederapp.com)
 * [Spike](https://www.newswhip.com)
 * [Storyful](https://storyful.com)
