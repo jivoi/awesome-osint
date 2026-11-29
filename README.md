@@ -769,6 +769,7 @@ algorithms, knowledgebase and AI technology.
 * [InMobPrefix](https://github.com/hstsethi/in-mob-prefix) - Dataset, charts, models about mobile phone numbers prefixes in India along with their respective state, operator.
 * [Phone Validator](https://www.phonevalidator.com/index.aspx) - Pretty accurate phone lookup service, particularly good against Google Voice numbers.
 * [PhoneInfoga](https://github.com/sundowndev/PhoneInfoga) - Advanced information gathering & OSINT framework for phone numbers.
+* [ProWebLook](https://proweblook.com/phone-number-validator) - Phone number validation, carrier/VoIP detection, WhatsApp & WhatsApp Business presence verification, reverse caller ID lookup, email verification, 62-DNSBL blacklist checking, and edge IP geolocation via web tools, REST API, and MCP server (free tier included).
 * [Reverse Phone Lookup](https://www.reversephonelookup.com/) - Detailed information about phone carrier, region, service provider, and switch information.
 * [SearchPeopleFREE](https://www.searchpeoplefree.com/phone-lookup) - a reverse name, address, email address, or phone lookup that allows you to discover the owner of a phone number or who lives at an address.
 * [Spy Dialer](https://spydialer.com/) - Get the voicemail of a cell phone & owner name lookup.
