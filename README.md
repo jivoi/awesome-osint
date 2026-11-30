@@ -1594,6 +1594,7 @@ algorithms, knowledgebase and AI technology.
 
 ## [↑](#-table-of-contents) Agentic and LLM OSINT Tools
 
+* [Kineviz](https://www.kineviz.com/) - Browser-based graph visualization and link analysis platform with an AI agent whose findings link back to the source data. Connects to external and internal data sources.
 * List your Agentic and LLM OSINT tools here
 
 ## [↑](#-table-of-contents) Maritime
