@@ -1547,6 +1547,7 @@ algorithms, knowledgebase and AI technology.
 * [HTTPs Everywhere](https://www.eff.org/https-everywhere/)
 * [I2P](https://geti2p.net)
 * [justdeleteme](https://justdelete.me)
+* [Kage](https://gitlab.com/YKupriyanov/Kage) - Native macOS menu bar network stealth and telemetry shield featuring TLS SNI splitting (RFC 8446), encrypted DNS-over-TLS, public Wi-Fi ARP MITM detection, and a 9-feed threat sinkhole for investigator OPSEC.
 * [KeePass Password Safe](https://keepass.info) - is a free and open-source password manager that uses the most secure encryption algorithms to safegard your passwords.
 * [Lastpass](https://lastpass.com)
 * [Lockbin](https://lockbin.com)
