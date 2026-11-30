@@ -536,6 +536,7 @@ algorithms, knowledgebase and AI technology.
 ### [↑](#-table-of-contents) LinkedIn
 
 * [the-endorser](https://github.com/eth0izzle/the-endorser) - Tool that allows you to draw out relationships between people on LinkedIn via endorsements/skills.
+* [LinkedIn Boolean Search Builder](https://linktrackapp.com/linkedin-boolean-search) - Free browser tool that builds LinkedIn Boolean strings and Google X-ray queries from job titles, required skills and excluded terms.
 * [LinkedInDumper](https://github.com/l4rm4nd/LinkedInDumper) - Script to dump/scrape/extract company employees info from LinkedIn API.
 
 ### [↑](#-table-of-contents) Telegram
