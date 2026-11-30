@@ -102,12 +102,12 @@ Thanks to our main contributors
 
 *The main search engines used by users.*
 
-* [Aol](https://search.aol.com) - The web for America.
+* [Aol](https://search.aol.com) - American search engine
 * [Bing](https://www.bing.com) - Microsoft´s search engine.
 * [Brave](https://search.brave.com) - a private, independent, and transparent search engine.
 * [Goodsearch](https://www.goodsearch.com) - a search engine for shopping deals online.
-* [Google Search](https://www.google.com) - Most popular search engine.
-* [Instya](https://www.instya.com) -  You can searching shopping sites, dictionaries, answer sites, news, images, videos and much more.
+* [Google Search](https://www.google.com) - Most popular search engine, by Google
+* [Instya](https://www.instya.com) -  Search shopping sites, dictionaries, answer sites, news, images, videos and much more.
 * [Lycos](https://www.lycos.com) - A search engine for pictures, videos, news and products.
 * [Mojeek](https://www.mojeek.com/) - A growing independent search engine which does not track you.
 * [Perplexity](https://www.perplexity.ai) - AI-powered search engine with source citations.
