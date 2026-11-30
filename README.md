@@ -1519,6 +1519,7 @@ algorithms, knowledgebase and AI technology.
 ## [↑](#-table-of-contents) Social Network Analysis
 
 * [Gephi](https://gephi.org) - is an open-source graph and network visualization software.
+* [JournalInt](https://www.journalint.com/en) - Extracts relations between people and organisations from documents and web pages, each with its verbatim quote, into a reviewable relationship graph. Free beta by invitation.
 * [ORA-LITE](https://www.cmu.edu/casos-center/research/tools/)
 * [Sentinel Visualizer](https://www.fmsasg.com)
 * [Visual Investigative Scenarios](https://vis.occrp.org)
