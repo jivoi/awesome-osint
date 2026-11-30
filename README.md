@@ -1556,6 +1556,7 @@ algorithms, knowledgebase and AI technology.
 * [MetaClean](https://github.com/Moresyl/metaclean) - Cross-platform desktop app for removing sensitive metadata from files locally before sharing them during OSINT investigations.
 * [Nixory](https://nixory.sourceforge.net)
 * [NoScript](https://noscript.net)
+* [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Decentralized zero-storage RAM-only messenger and C++20 AI agent bridge (`libnull_agent_bridge`) over BitTorrent DHT (`BEP-44`) with 20-second message burn in `mlock` RAM, 60-second room coordinate teleportation, a built-in OpenGL RAM keyboard, and `0.1 ms` snatch wipe.
 * [Open DNS](https://www.opendns.com/home-internet-security)
 * [Open PGP](https://www.enigmail.net/index.php/en)
 * [Oscobo Search Engine](https://oscobo.co.uk)
