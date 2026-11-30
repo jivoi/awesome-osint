@@ -949,7 +949,7 @@ algorithms, knowledgebase and AI technology.
 * [IPOK](https://ipok.io) - Free, no-login IP reputation lookup that aggregates up to 8 risk sources, flags residential vs datacenter, and profiles /24 C-block neighbors. Also offers a CLI and a Chrome extension.
 * [IPVoid](https://www.ipvoid.com) - IP address toolset.
 * [ISP.Tools](https://www.isp.tools) - Is a free platform offering network diagnostic tools (ping, traceroute, MTR, DNS, WHOIS, HTTP, etc.) tailored for ISPs and infrastructure professionals.
-* [Kloth](https://www.kloth.net/services)
+* [Kloth](https://www.kloth.net/services) - [LinkGuard](https://linkguard.scouthub.dev/) - Open-source (MIT) URL threat scanner. Follows the redirect chain and checks VirusTotal, urlscan.io, Google Safe Browsing, URLhaus, PhishTank and AbuseIPDB in parallel, then explains a 0-100 risk score. Arabic and English.
 * [Majestic](https://majestic.com) - Find out who links to your website.
 * [Mark Monitor WHOIS](https://whois-webform.markmonitor.com/whois/) - Displays domain registration information.
 * [MaxMind](https://www.maxmind.com)
