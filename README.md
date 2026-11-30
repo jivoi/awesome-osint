@@ -1528,6 +1528,7 @@ algorithms, knowledgebase and AI technology.
 
 * [Abine](https://www.abine.com)
 * [Adium](https://adium.im)
+* [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Rootless and PC-free Android/HyperOS debloater and background firewall that strips 260+ built-in firmware spyware daemons and telemetry trackers (`--user 0`, `AppOps`, `BPF chain3`) while leaving the OS VPN slot free.
 * [Bitwarden](https://bitwarden.com) - Open-source password manager with cross-platform support.
 * [CCleaner](https://www.piriform.com/ccleaner)
 * [Chatsecure](https://chatsecure.org)
