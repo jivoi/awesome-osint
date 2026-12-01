@@ -1219,6 +1219,7 @@ algorithms, knowledgebase and AI technology.
 * [Street Crime Map](https://streetcrimemap.co.uk/) - Street-level police records for England, Wales and Northern Ireland counted by area and category, with coverage notes.
 * [SunCalc](https://www.suncalc.org/)
 * [Tableau](https://www.tableausoftware.com)
+* [Terrain Viewer](https://historical-satellite.iconem.com) - Compare dated satellite and aerial imagery (Esri Wayback, Google Earth, national archives, Bring Your Own Data) on a timeline, compared side by side or overlaid with comparison blending modes/color matching. Free, open source, client-side.
 * [USGS (EarthExplorer)](https://earthexplorer.usgs.gov/)
 * [ViaMichelin](https://www.viamichelin.com)
 * [View in Google Earth](https://www.mgmaps.com/kml/#view)
