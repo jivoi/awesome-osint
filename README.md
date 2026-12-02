@@ -1000,6 +1000,7 @@ algorithms, knowledgebase and AI technology.
 * [WhatIsMyIPAddress](https://whatismyipaddress.com)
 * [Who.is](https://who.is/) - Domain whois information.
 * [Whois Arin Online](https://whois.arin.net) - is a web service for Whois data contained within ARIN's registration database
+* [WhoisFreaks WHOIS History](https://whoisfreaks.com/tools/whois/history/lookup) - Past WHOIS records for a domain (registrant, registrar, nameservers by date). Shows the record count and latest snapshot without an account; full history needs a free sign-in.
 * [WhoIsHostingThis](https://www.whoishostingthis.com)
 * [WhoisMind](https://www.whoismind.com)
 * [Whoisology](https://whoisology.com)
