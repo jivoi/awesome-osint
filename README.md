@@ -964,6 +964,7 @@ algorithms, knowledgebase and AI technology.
 * [Qualys SSL Check](https://www.ssllabs.com/ssltest/) - SSL Test configuration compliance.
 * [Quantcast](https://www.quantcast.com)
 * [Quick Sprout](https://www.quicksprout.com)
+* [RDAP Domain WHOIS Security MCP](https://github.com/theluckystrike/rdap-domain-whois-security-mcp) - Open-source MCP server for zero-key RDAP domain WHOIS, DNSSEC status, registrar lookup, IP allocation, and ASN registration queries (live endpoint at https://rdap-domain-whois-security-mcp.lipmichal.workers.dev/mcp).
 * [RedirectDetective](https://redirectdetective.com)
 * [Remote DNS Lookup](https://remote.12dt.com)
 * [Robtex](https://www.robtex.com) - is an IP address and domain name based researching websites that offers multiple services such as Reverse DNS Lookup, Whois, and AS Macros.
