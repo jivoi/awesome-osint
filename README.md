@@ -406,7 +406,7 @@ algorithms, knowledgebase and AI technology.
 * [Linkedin](https://www.linkedin.com)
 * [Mixi (Japan)](https://mixi.jp)
 * [Odnoklassniki (Russia)](https://ok.ru)
-* [Pinterest](https://www.pinterest.com) - is an image sharing social media service used to easly discover, share and save ideas using visual representation.
+* [Pinterest](https://www.pinterest.com) - is an image sharing social media service used to easily discover, share and save ideas using visual representation.
 * [Qzone (China)](https://qzone.qq.com)
 * [Reddit](https://www.reddit.com)
 * [Threads](https://www.threads.net) - Text-based conversation app from Meta.
@@ -508,7 +508,7 @@ algorithms, knowledgebase and AI technology.
 * [RedditMetis](https://redditmetis.com/) - RedditMetis is a Reddit user analysis tool to see the summary and statistics for a Reddit account, including top posts and user activity etc.
 * [Subreddits](https://subreddits.org) - Discover new subreddits.
 * [Reddit Comment Search](https://redditcommentsearch.com/) - Analyze a reddit users by comment history.
-* [Universal Scammer List](https://universalscammerlist.com/) - This acts as the website-portion for the subreddit /r/universalscammerlist. That subreddit, in conjuction with this website and a reddit bot, manages a list of malicious reddit accounts and minimizes the damage they can deal. This list is referred to as the "USL" for short.
+* [Universal Scammer List](https://universalscammerlist.com/) - This acts as the website-portion for the subreddit /r/universalscammerlist. That subreddit, in conjunction with this website and a reddit bot, manages a list of malicious reddit accounts and minimizes the damage they can deal. This list is referred to as the "USL" for short.
 * [Reddit Comment Lookup](https://randomtools.io/reddit-comment-search/) - Search for reddit comments by reddit username.
 
 
@@ -659,7 +659,7 @@ algorithms, knowledgebase and AI technology.
 * [IDCrawl](https://www.idcrawl.com/username) - Search for a username in popular social networks.
 * [Maigret](https://github.com/soxoj/maigret) - Collect a dossier on a person by username.
 * [Name Chk](https://www.namechk.com) - Check over 30 domains and more than 90 social media account platforms.
-* [Name Checkup](https://namecheckup.com) - is a search tool that allows you to check the avilability of a givrn username from all over the social media. Inaddition it also sllows you to check the avilability of a given domain name.
+* [Name Checkup](https://namecheckup.com) - is a search tool that allows you to check the availability of a givrn username from all over the social media. Inaddition it also sllows you to check the avilability of a given domain name.
 * [NexFil](https://github.com/thewhiteh4t/nexfil) - checks username from almost all social network sites.
 * [Seekr](https://github.com/seekr-osint/seekr) A multi-purpose all in one toolkit for gathering and managing OSINT-Data with a neat web-interface. Can be used for note taking and username checking.
 * [Sherlock](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
@@ -686,12 +686,12 @@ algorithms, knowledgebase and AI technology.
 * [BuscaPaginasBlancas](https://github.com/GeiserX/BuscaPaginasBlancas) - OSINT tool for extracting contact information from Spanish white pages (Paginas Blancas).
 * [California Justice Watch](https://cajusticewatch.com) - Free. Public-records accountability data for California: 58 district attorneys, 196 public defenders, 1,620 sitting judges, 1,500 law-enforcement officers with documented misconduct, 247 Commission on Judicial Performance discipline records (plus full-text search over 250 CJP decision PDFs), and 671 POST decertifications. Open API + MCP server.
 * [Canada411](https://www.canada411.ca) - Search by person, phone number, and business. Free.
-* [Classmates](https://www.classmates.com) - High-school focused people search. Free acounts allow creating a profile and viewing other members. Premium account required to contact other members.
+* [Classmates](https://www.classmates.com) - High-school focused people search. Free accounts allow creating a profile and viewing other members. Premium account required to contact other members.
 * [ContactOut](https://contactout.com/) - Unlock the world's most accurate contact data. Find emails & phone for 300M professionals.
 * [CrunchBase](https://www.crunchbase.com) - Business information database, with a focus on investment, acquisition, and executive data. Ancillary focus on market research and connecting founders and investors.
 * [FaceCheck.ID](https://facecheck.id) - Search the internet by face.
 * [Family Search](https://familysearch.org) - Popular genealogy site. Free, but registration required. Funded by The Church Of Jesus Christ of Latter-day Saints.
-* [FamilyTreeNow](https://familytreenow.com) - Research family and geneology, no registration required, can search addresses, phone numbers, and email addresses as well as associations.
+* [FamilyTreeNow](https://familytreenow.com) - Research family and genealogy, no registration required, can search addresses, phone numbers, and email addresses as well as associations.
 * [FinalNotes Obituary Research Guide](https://www.finalnotes.page/obituary-research-guide/) - Guide for finding obituary records, preserving source trails, and turning obituary clues into sourced family-history stories.
 * [Federal Bureau of Prisons - Inmate Locator (US)](https://www.bop.gov/inmateloc) - Search federal inmates incarcerated from 1982 to the present. 
 * [Fold3 (US Military Records)](https://www.fold3.com) - Search military records. Search filters limited with free access. Premium access requires subscription.
@@ -854,7 +854,7 @@ algorithms, knowledgebase and AI technology.
 * [SEMrush](https://www.semrush.com)
 * [Serpstat](https://serpstat.com)
 * [SpyFu](https://www.spyfu.com)
-* [Tracxn](https://tracxn.com) - Search information about a company such as aquisitions, investors, people, research, etc
+* [Tracxn](https://tracxn.com) - Search information about a company such as acquisitions, investors, people, research, etc
 * [UniCourt](https://unicourt.com/) - Limited free searches, premium data upsell. Nationwide search of 100 million+ United States court cases.
 * [Vault](https://www.vault.com) - Well-known ranking of largest United States Corporations.
 * [WhiteIntel](https://whiteintel.dev) - Free corporate and offshore ownership graph: trace a company to its beneficial owners across 31 public registries (Companies House, GLEIF, ICIJ Offshore Leaks, OpenSanctions, SEC EDGAR), with sanctions screening and fully cited dossiers. Queryable by AI agents over MCP.
@@ -1454,7 +1454,7 @@ algorithms, knowledgebase and AI technology.
 * [Bizint](https://www.bizint.com)
 * [Cacoo](https://cacoo.com)
 * [Canva](https://www.canva.com)
-* [Chart.js](https://www.chartjs.org) - a javascript library that allows you to create charts easly
+* [Chart.js](https://www.chartjs.org) - a javascript library that allows you to create charts easily
 * [chartblocks](https://www.chartblocks.com)
 * [creately](https://creately.com)
 * [Crossfilter](https://square.github.io/crossfilter)
@@ -1647,7 +1647,7 @@ algorithms, knowledgebase and AI technology.
 * [QuickCode](https://quickcode.io/) - Python and R data analysis environment.
 * [ReconFTW](https://github.com/six2dez/reconftw) - Automated reconnaissance framework for bug bounty and pentesting with multiple integrated tools.
 * [Router Passwords](https://www.routerpasswords.com) - Online database of default router passwords.
-* [SerpApi](https://serpapi.com/) - Scrapes Google search and 25+ search engines with ease and retruns a raw JSON. Supports 10 API wrappers.
+* [SerpApi](https://serpapi.com/) - Scrapes Google search and 25+ search engines with ease and returns a raw JSON. Supports 10 API wrappers.
 * [SerpScan](https://github.com/Alaa-abdulridha/SerpScan) - Powerful PHP script designed to allow you to leverage the power of dorking straight from the comfort of your command line. Analyzes data from Google, Bing, Yahoo, Yandex, and Badiu.
 * [Sintelix](https://sintelix.com/) - Sintelix is an open source intelligence (OSINT) and graphical link analysis tool for gathering and connecting information for investigative tasks.
 * [sn0int](https://github.com/kpcyrd/sn0int) - Semi-automatic OSINT framework and package manager.
