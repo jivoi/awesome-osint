@@ -918,6 +918,7 @@ algorithms, knowledgebase and AI technology.
 * [DNSDumpster](https://dnsdumpster.com) - is a website that will help you discover hosts related to a specific domain.
 * [DNSStuff](https://www.dnsstuff.com)
 * [DNSViz](https://dnsviz.net)
+* [Domain Contact & Tech Stack Enricher](https://apify.com/salmon_chaparral/domain-contact-tech-enricher) - Hosted MCP server and API for live DNS, MX/SPF/DMARC email hygiene, WHOIS, and 70+ technology stack detection ([docs hub](https://craftcamp1.github.io/apify-mcp-servers/)).
 * [Domain Crawler](https://www.domaincrawler.com)
 * [Domain Dossier](https://centralops.net/co/DomainDossier.aspx)
 * [Domain Hunter](https://github.com/WhiteBite/Domain-Hunter) - Free, open-source, 100% client-side bulk domain availability checker and name generator: checks up to 3,000 names across 148 TLD zones by calling registry RDAP endpoints directly from the browser (no servers, no API keys, no tracking), with DNS-over-HTTPS corroboration for low-trust ccTLDs, live registrar prices with 3-year TCO, and CSV/Markdown export. MIT. ([live demo](https://whitebite.github.io/Domain-Hunter/))
