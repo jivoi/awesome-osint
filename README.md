@@ -810,6 +810,7 @@ algorithms, knowledgebase and AI technology.
 ## [↑](#-table-of-contents) Company Research
 
 * [AllStocksLinks](https://www.allstocks.com/links)
+* [AtlasForgeX](https://atlasforgex.com/) - Desktop app that reads official business registers in 92 countries and lists companies with the register source shown for each field. Paid.
 * [Better Business Bureau](https://www.bbb.org)
 * [Bloomberg](https://www.bloomberg.com/research/company/overview/overview.asp)
 * [BrownBook](https://www.brownbook.net/)
