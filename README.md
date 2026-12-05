@@ -592,7 +592,7 @@ algorithms, knowledgebase and AI technology.
 * [InstaBot](https://telegram.me/InstaBot) — Downloads Instagram media.
 * [ITP Infotrack](https://infotrackpeople.org/) — People, vehicle, property lookup.
 * [Leak OSINT](https://telegram.me/Leak_SSINTbot) — Phone-number leakage check.
-* [Maigret OSINT bot](https://t.me/osint_maigret_bot) — Username search on 1,366 sites.
+* [Maigret OSINT bot](https://www.maigret.app/) — Username search on 1,366 sites.
 * [mnp_bot](https://t.me/mnp_bot) — Phone operator + region.
 * [MotherSearchBot](https://t.me/MotherSearchBot) — Google-like Telegram search.
 * [NEUROAUTOSEARCH](https://t.me/noblackAuto_bot) — Car DB search + neural networks.
