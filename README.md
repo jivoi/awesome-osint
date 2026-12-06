@@ -1040,6 +1040,7 @@ algorithms, knowledgebase and AI technology.
 
 ## [↑](#-table-of-contents) Image Search
 
+* [AI Face Scan](https://www.aifacescan.org) - Free web reverse face search across public sources (3 free daily scans, no signup), video multi-face cast parser, REST API, and Streamable HTTP MCP server.
 * [Baidu Images](https://image.baidu.com)
 * [Bing Images](https://www.bing.com/images)
 * [Clarify](https://clarify.io)
