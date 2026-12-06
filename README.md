@@ -1396,6 +1396,7 @@ algorithms, knowledgebase and AI technology.
 * [Talkwalker](https://www.talkwalker.com)
 * [Topic Watch](https://github.com/0xzerolight/topic_watch) - Self-hosted news monitor that uses an LLM to only notify on genuinely new information.
 * [The Old Reader](https://theoldreader.com)
+* [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) - Monitor a public page for an expected phrase and get an alert if the phrase disappears or the page becomes unavailable.
 * [versionista](https://versionista.com)
 * [visualping](https://visualping.io)
 * [Wayback-Diff](https://github.com/GeiserX/Wayback-Diff)
