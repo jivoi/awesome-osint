@@ -719,6 +719,7 @@ algorithms, knowledgebase and AI technology.
 * [Voter Records](https://voterrecords.com/) - Free political research tool to study more than 100 Million US voter records.
 * [White Pages (US)](https://www.whitepages.com) - People search. Limited free info, premium data upsell.
 * [ZabaSearch](https://www.zabasearch.com/)
+- [FaceSeek](https://faceseek.online/) - reverse face search from one photo; free first check, no account.
 
 ## [↑](#-table-of-contents) Email Search / Email Check
 
