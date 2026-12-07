@@ -1595,6 +1595,7 @@ algorithms, knowledgebase and AI technology.
 ## [↑](#-table-of-contents) Agentic and LLM OSINT Tools
 
 * List your Agentic and LLM OSINT tools here
+* [Agent Attribution Radar](https://github.com/xgbtxy/agent-attribution-radar) - Zero-dependency AI agent behavioral attribution, exact SHAP forensics, and early-warning anomaly detection for investigating autonomous vs. human-steered agent activity.
 
 ## [↑](#-table-of-contents) Maritime
 
