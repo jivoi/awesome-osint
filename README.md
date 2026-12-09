@@ -6,7 +6,7 @@ A curated list of amazingly awesome open source intelligence tools and resources
 [Open-source intelligence (OSINT)](https://en.wikipedia.org/wiki/Open-source_intelligence) is intelligence collected from publicly available sources.
 In the intelligence community (IC), the term "open" refers to overt, publicly available sources (as opposed to covert or clandestine sources). 
 
-This list is to help all of those who are into Cyber Threat Intellience (CTI), threat hunting, or OSINT. From beginners to advanced. 
+This list is to help all of those who are into Cyber Threat Intelligence (CTI), threat hunting, or OSINT. From beginners to advanced. 
 
 Happy hacking and hunting 🧙‍♂️
 
@@ -659,7 +659,7 @@ algorithms, knowledgebase and AI technology.
 * [IDCrawl](https://www.idcrawl.com/username) - Search for a username in popular social networks.
 * [Maigret](https://github.com/soxoj/maigret) - Collect a dossier on a person by username.
 * [Name Chk](https://www.namechk.com) - Check over 30 domains and more than 90 social media account platforms.
-* [Name Checkup](https://namecheckup.com) - is a search tool that allows you to check the avilability of a givrn username from all over the social media. Inaddition it also sllows you to check the avilability of a given domain name.
+* [Name Checkup](https://namecheckup.com) - is a search tool that allows you to check the availability of a given username from all over the social media. In addition it also allows you to check the availability of a given domain name.
 * [NexFil](https://github.com/thewhiteh4t/nexfil) - checks username from almost all social network sites.
 * [Seekr](https://github.com/seekr-osint/seekr) A multi-purpose all in one toolkit for gathering and managing OSINT-Data with a neat web-interface. Can be used for note taking and username checking.
 * [Sherlock](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
@@ -801,7 +801,7 @@ algorithms, knowledgebase and AI technology.
 * [Newswise](https://www.newswise.com)
 * [Patent Attorneys/Agent Search](https://oedci.uspto.gov/OEDCI/) - Official listing of U.S. attorneys qualified to represent individuals in U.S. patent office proceedings.
 * [PRNewswire](https://prnmedia.prnewswire.com)
-* [ReseacherID](https://www.researcherid.com)
+* [ResearcherID](https://www.researcherid.com)
 * [SheSource](https://www.shesource.org)
 * [Sources](https://www.sources.com)
 * [TRExpertWitness](https://trexpertwitness.com)
@@ -854,7 +854,7 @@ algorithms, knowledgebase and AI technology.
 * [SEMrush](https://www.semrush.com)
 * [Serpstat](https://serpstat.com)
 * [SpyFu](https://www.spyfu.com)
-* [Tracxn](https://tracxn.com) - Search information about a company such as aquisitions, investors, people, research, etc
+* [Tracxn](https://tracxn.com) - Search information about a company such as acquisitions, investors, people, research, etc
 * [UniCourt](https://unicourt.com/) - Limited free searches, premium data upsell. Nationwide search of 100 million+ United States court cases.
 * [Vault](https://www.vault.com) - Well-known ranking of largest United States Corporations.
 * [WhiteIntel](https://whiteintel.dev) - Free corporate and offshore ownership graph: trace a company to its beneficial owners across 31 public registries (Companies House, GLEIF, ICIJ Offshore Leaks, OpenSanctions, SEC EDGAR), with sanctions screening and fully cited dossiers. Queryable by AI agents over MCP.
@@ -941,7 +941,7 @@ algorithms, knowledgebase and AI technology.
 * [IntoDNS.ai](https://intodns.ai) - AI-powered DNS and email security scanner with SPF, DKIM, DMARC, DNSSEC checks and fix suggestions.
 * [IP 2 Geolocation](https://ip2geolocation.com)
 * [IP2Location](https://www.ip2location.com/demo) - A comprehensive IP intelligence database and API for accurate geolocation, ASN mapping, and VPN/Tor/Proxy detection.
-* [IP Geolocation API DB-IP](https://db-ip.com) - Pprovides IP geolocation and intelligence.
+* [IP Geolocation API DB-IP](https://db-ip.com) - Provides IP geolocation and intelligence.
 * [ip2geo.dev](https://ip2geo.dev) - IP geolocation API providing city, country, timezone, ASN, and currency data from IP addresses.
 * [IP Location](https://www.iplocation.net) - is used for mapping of an IP address or MAC address to the real-world geographic location of an Internet-connected computing or a mobile device.
 * [IP Location.io](https://iplocation.io) - IPLocation.io allows you to check the location of an IP for free
