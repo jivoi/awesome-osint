@@ -439,6 +439,7 @@ algorithms, knowledgebase and AI technology.
 * [SocialBakers](https://www.socialbakers.com)
 * [SocialBlade](https://socialblade.com)
 * [Tagboard](https://tagboard.com)
+* [StoriesDownload](https://storiesdownload.org) - Free browser-based viewer and downloader for public social media stories and highlights with no login required.
 
 ## Social Media Tools
 
