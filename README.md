@@ -1392,6 +1392,7 @@ algorithms, knowledgebase and AI technology.
 * [RSS Feed Reader](https://chrome.google.com/webstore/detail/rss-feed-reader/pnjaodmkngahhkoihejjehlcdlnohgmp)
 * [RSS Search Engine](https://ctrlq.org/rss)
 * [RSSOwl](https://www.rssowl.org)
+* [Scoutlio](https://scoutlio.com) - Watches web pages and prices for changes and sends you an alert.
 * [Selfoss](https://selfoss.aditu.de)
 * [Silobreaker](https://www.silobreaker.com)
 * [Talkwalker](https://www.talkwalker.com)
