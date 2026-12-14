@@ -1078,6 +1078,7 @@ algorithms, knowledgebase and AI technology.
 * [Forensically](https://29a.ch/photo-forensics/)
 * [forensics.media](https://forensics.media/tools/)  - Free in-browser image forensics suite: EXIF/metadata viewer, Error Level Analysis, clone/copy-move and double-JPEG detection. Runs client-side, nothing uploaded.
 * [FotoForensics](https://www.fotoforensics.com)
+* [FoundYou](https://foundyou.morgunov.tech) - A photo check before you post: what a picture gives away — the place, the time, your phone and the people in it. The app makes a clean copy, and the file never leaves your device.
 * [GeoSpy](https://geospy.web.app/) - AI based image osint tool
 * [ImgOps](https://imgops.com/)
 * [ImpulseAdventure](https://www.impulseadventure.com/photo/jpeg-snoop.html)
