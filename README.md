@@ -1001,6 +1001,7 @@ algorithms, knowledgebase and AI technology.
 * [Website Informer](https://website.informer.com)
 * [WebsiteTechMiner.py](https://github.com/cybersader/WebsiteTechMiner-py) - automates gathering website profiling data into a CSV from the "BuiltWith" or "Wappalyzer" API for tech stack information, technographic data, website reports, website tech lookups, website architecture lookups, etc.
 * [WhatIsMyIPAddress](https://whatismyipaddress.com)
+* [YARA.X](https://www.yara-x.com/) - Free IP and domain intelligence in the browser: RDAP owner and abuse contact, certificate transparency subdomains, Tor exit detection and reputation from URLhaus, VirusTotal and AbuseIPDB. Not affiliated with VirusTotal's YARA-X.
 * [Who.is](https://who.is/) - Domain whois information.
 * [Whois Arin Online](https://whois.arin.net) - is a web service for Whois data contained within ARIN's registration database
 * [WhoIsHostingThis](https://www.whoishostingthis.com)
