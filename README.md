@@ -1225,6 +1225,7 @@ algorithms, knowledgebase and AI technology.
 * [USGS (EarthExplorer)](https://earthexplorer.usgs.gov/)
 * [ViaMichelin](https://www.viamichelin.com)
 * [View in Google Earth](https://www.mgmaps.com/kml/#view)
+* [War SITREP](https://warsitrep.com)  - Live map of armed conflicts and a daily written brief for 13 conflict regions, built from open sources. Needs a free account for the full map. Paid plans from $9.99 a month.
 * [Wikimapia](https://wikimapia.org)
 * [Windy](https://www.windy.com/)
 * [World Monitor](https://www.worldmonitor.app) - Real-time global intelligence platform with live conflict tracking, military flight and vessel monitoring, GPS jamming data, satellite imagery, and geopolitical risk scores across 5 specialized dashboards.
