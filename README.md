@@ -445,6 +445,7 @@ algorithms, knowledgebase and AI technology.
 
 ### [↑](#-table-of-contents) Twitter
 
+* [Deleted Tweets Finder](https://deletedtweetsfinder.com) - Search merged Wayback Machine captures across twitter.com, x.com, and mobile.twitter.com, verify live vs. deleted X post status, and decode 64-bit Snowflake UTC timestamps.
 * [ExportData](https://www.exportdata.io/) - Data export tool for historical tweets, followers & followings and historical trends.
 * [Foller.me](https://foller.me)
 * [MyTweetAlerts](https://www.mytweetalerts.com/) - A tool to create custom email alerts based on Twitter search.
