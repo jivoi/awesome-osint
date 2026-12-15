@@ -1368,6 +1368,7 @@ algorithms, knowledgebase and AI technology.
 ## [↑](#-table-of-contents) Web Monitoring
 
 * [Alltop](https://alltop.com)
+* [Awesome Scarcity Drop Radar](https://github.com/Domainsun/awesome-scarcity-drop-radar) - MIT zero-dependency Node.js CLIs, structured open datasets, and release-calendar references for monitoring official public portals (US CBP Global Entry/NEXUS, CISA KEV advisories, Silicon Valley ATS boards, public housing notices, and cloud GPU availability).
 * [Awasu](https://www.awasu.com)
 * [Bridge.Suumitsu](https://bridge.suumitsu.eu)
 * [ChangeDetection.io](https://changedetection.io)
