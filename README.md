@@ -732,6 +732,7 @@ algorithms, knowledgebase and AI technology.
 * [Email Permutator](https://www.polished.app/email-permutator/) - A powerful tool designed to aid professionals in generating a range of potential email addresses for a specific contact.
 * [EmailHippo](https://tools.verifyemailaddress.io) - is an email address verification platform that will check whether a given email address exists or not.
 * [EmailRep](https://emailrep.io) - Email address reputation and risk scoring service.
+* [EmpowSec Email Authentication Checker](https://www.empowsec.com/en/tools/email-authentication-checker) - Free, no sign-up check of a domain's SPF, DKIM, DMARC, BIMI, MTA-STS and TLS reporting records that flags gaps that make spoofing easier.
 * [Epieos Tools](https://tools.epieos.com) - Collection of OSINT tools for email investigations.
 * [FindWorkEmails](https://findworkemails.com/tools/mx-spf-checker) - Free zero-signup MX, SPF, DMARC, and corporate work email verification utilities (with live SMTP checks and domain lookup).
 * [Ghunt](https://github.com/mxrch/GHunt) - Investigate Google emails and documents.
@@ -928,6 +929,7 @@ algorithms, knowledgebase and AI technology.
 * [DomainRecon](https://kriztalz.sh/domain-recon/) - Retrieve DNS records, subdomains, SSL certificates and WHOIS / RDAP data for a given website.
 * [Domain Tools](https://whois.domaintools.com) - Whois lookup and domain/ip historical data.
 * [Easy whois](https://www.easywhois.com)
+* [EmpowSec Redirect Chain Checker](https://www.empowsec.com/en/tools/redirect-chain-checker) - Free, no sign-up tool that expands short links and shows every redirect hop, the final destination, cross-domain jumps and tracking parameters.
 * [Exonera Tor](https://exonerator.torproject.org) - A database of IP addresses that have been part of the Tor network. It answers the question whether there was a Tor relay running on a given IP address on a given date.
 * [Focsec](https://focsec.com) - Threat Intelligence API that detects if a IP address is associated with a VPN, Proxy, TOR or Bots.
 * [Follow.net](https://follow.net)
