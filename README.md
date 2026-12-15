@@ -1594,6 +1594,7 @@ algorithms, knowledgebase and AI technology.
 * [dnsx](https://github.com/projectdiscovery/dnsx) - A fast and multi-purpose DNS toolkit from ProjectDiscovery for running DNS probes, resolving records and filtering DNS responses.
 * [Merklemap](https://www.merklemap.com/) - Discover and enumerate all subdomains associated with a website, including those not publicly advertised. Works by ingesting certificate transparency logs.
 * [Subhunt](https://github.com/ahmadouniass/Subdomains-finder-subhunt) - Multi-source subdomain enumeration tool querying crt.sh Certificate Transparency logs, HackerTarget, and RapidDNS. Features HTTP/HTTPS liveness probing with status codes, alive/dead filtering, multi-format export (TXT/JSON/CSV), and a full CLI.
+* [QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) - Free zero-signup browser auditor and public API/MCP tool checking DMARC, SPF, DNSSEC, CAA, MTA-STS, and TLS-RPT over DNS-over-HTTPS with SHA-256 receipts.
 
 ## [↑](#-table-of-contents) Agentic and LLM OSINT Tools
 
