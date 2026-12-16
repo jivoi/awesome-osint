@@ -1364,6 +1364,7 @@ algorithms, knowledgebase and AI technology.
 * [World Integrated Trade Solution](https://wits.worldbank.org)
 * [WTO Statistics](https://www.wto.org/english/res_e/statis_e/statis_e.htm)
 * [Zanran](https://zanran.com)
+* [Atrox](https://atroxintel.com/) - Open-source intelligence trackers and free CSV/JSON datasets on Russian energy/military strikes, sanctioned crypto flows (A7A5), and Baltic shadow-fleet tankers.
 
 ## [↑](#-table-of-contents) Web Monitoring
 
