@@ -819,6 +819,7 @@ algorithms, knowledgebase and AI technology.
 * [Canadian Business Research](https://www.canada.ca/en/services/business/research.html)
 * [capitol-cli](https://github.com/NPCmillionaire/capitol-cli) - Free, open-source CLI that tracks U.S. House members' stock trades from official STOCK Act filings, with committee cross-references and late-filing flags.
 * [Caselaw Access Project](https://case.law/) - Collection of full text of historical (not up-to-date) cases from United States state appellate courts.  
+* [Chief Index](https://chiefindex.com) - Free SEC EDGAR database covering 9,097 public companies, 5,658 sitting CEOs, Form 8-K transitions, Form 4 insider activity, and [CC BY 4.0 CEO benchmark CSVs](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks).
 * [Company Registration Round the World](https://www.commercial-register.sg.ch/home/worldwide.html)
 * [Company Research Resources by Country Comparably](https://www.comparably.com)
 * [CompeteShark](https://competeshark.com)
