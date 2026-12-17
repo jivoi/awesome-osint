@@ -506,6 +506,7 @@ algorithms, knowledgebase and AI technology.
 * [REDARCS](https://the-eye.eu/redarcs/) - Reddit archives 2005-2023.
 * [Reddit Suite](https://chrome.google.com/webstore/detail/reddit-enhancement-suite/kbmfpngjjgdllneeigpgjifpgocmfgmb) - Enhances your reddit experience.
 * [Reddit User Analyser](https://atomiks.github.io/reddit-user-analyser/) - reddit user account analyzer.
+* [Reddit User Scraper](https://apify.com/actorforgehq/reddit-user-scraper) - Exports a Reddit user's public posts and comments with subreddit, score and date, plus karma and account age, as JSON or CSV. Paid per item.
 * [RedditMetis](https://redditmetis.com/) - RedditMetis is a Reddit user analysis tool to see the summary and statistics for a Reddit account, including top posts and user activity etc.
 * [Subreddits](https://subreddits.org) - Discover new subreddits.
 * [Reddit Comment Search](https://redditcommentsearch.com/) - Analyze a reddit users by comment history.
