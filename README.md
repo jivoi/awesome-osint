@@ -1115,6 +1115,7 @@ algorithms, knowledgebase and AI technology.
 * [YouTube Geofind](https://mattw.io/youtube-geofind/)
 * [YouTube Metadata](https://mattw.io/youtube-metadata/)
 * [YouTube](https://www.youtube.com)
+* [YT to Text](https://yttotext.com/) - Free web tool (no sign-up for single videos) to extract, search, and export timestamped YouTube video, Shorts, playlist, and channel transcripts (TXT, SRT, VTT, JSON, CSV).
 * [yt-dlp](https://github.com/yt-dlp/yt-dlp/) - Downloads videos from almost any online platform, along with information, thumbnails, subtitles, descriptions, and comments (comments only on a select few sites like Youtube and a few small sites). If a site is not supported, or a useful or crucial piece of metadata, including comments, is missing, create an issue.
 
 ## [↑](#-table-of-contents) Academic Resources and Grey Literature
