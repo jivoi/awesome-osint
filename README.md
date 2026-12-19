@@ -710,6 +710,7 @@ algorithms, knowledgebase and AI technology.
 * [Reunion](https://reunion.com) - People search. Limited free info, premium data upsell.
 * [Socialcatfish](https://socialcatfish.com/) - Superextensive people search which works worldwide. Searches are done from 200 Billion records.
 * [SearchBug](https://www.searchbug.com) - People search. Limited free info, premium data upsell.
+* [SFF](https://sffaddon.com) - Free, no-login tool to search public social media profiles across 30+ platforms by real name or username, separating direct matches from mentioned profiles.
 * [Spokeo](https://www.spokeo.com) - People search. Limited free info, premium data upsell.
 * [Surfface](https://surfface.com) - Face search and people finder that links faces to social media profiles and other public data.
 * [The National Archives (UK)](https://www.nationalarchives.gov.uk) - Search UK national archives.
