@@ -664,6 +664,7 @@ algorithms, knowledgebase and AI technology.
 * [Name Chk](https://www.namechk.com) - Check over 30 domains and more than 90 social media account platforms.
 * [Name Checkup](https://namecheckup.com) - is a search tool that allows you to check the availability of a given username from all over the social media. In addition it also allows you to check the availability of a given domain name.
 * [NexFil](https://github.com/thewhiteh4t/nexfil) - checks username from almost all social network sites.
+* [Parmak İzi](https://github.com/cybergah/parmakizi) - Check a username across 87 public platforms. Every rule is re-verified weekly against a known account, and unclear answers are reported as unclear instead of as hits. CLI with Tor/proxy support, plus a [web version](https://parmakizi.cybergah.com).
 * [Seekr](https://github.com/seekr-osint/seekr) A multi-purpose all in one toolkit for gathering and managing OSINT-Data with a neat web-interface. Can be used for note taking and username checking.
 * [Sherlock](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
 * [SherlockEye](https://sherlockeye.io/) - Search for publicly available information connected to a username, uncovering associated profiles and activities across the web.
