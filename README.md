@@ -1219,6 +1219,7 @@ algorithms, knowledgebase and AI technology.
 * [QuickMaps](https://chrome.google.com/webstore/detail/quick-maps/bgbojmobaekecckmomemopckmeipecij)
 * [SAS Planet](https://www.sasgis.org/sasplaneta/)  - Software used to view, download and stitch satellite images.
 * [Satellites Pro](https://satellites.pro/)
+* [Save North Korea](https://savenorthkorea.org/map) - Map of North Korean prison camps, missile bases and markets, with sources and dated satellite images.
 * [SatIntel](https://github.com/ANG13T/SatIntel)
 * [Scribble Maps](https://scribblemaps.com)
 * [Sentinel Hub](https://www.sentinel-hub.com/explore/sentinelplayground/)
