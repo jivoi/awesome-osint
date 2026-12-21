@@ -974,6 +974,7 @@ algorithms, knowledgebase and AI technology.
 * [Quick Sprout](https://www.quicksprout.com)
 * [RedirectDetective](https://redirectdetective.com)
 * [Remote DNS Lookup](https://remote.12dt.com)
+* [RIPEstat](https://stat.ripe.net/) - Look up IP addresses, prefixes and ASNs: routing, registration, abuse contacts and related statistics. By the RIPE NCC.
 * [Robtex](https://www.robtex.com) - is an IP address and domain name based researching websites that offers multiple services such as Reverse DNS Lookup, Whois, and AS Macros.
 * [SameID](https://sameid.net)
 * [ScanMalware](https://scanmalware.com) - Free URL scanner that renders a page in a sandboxed browser and reports phishing and malware verdicts, network requests, technologies, TLS/JARM fingerprints and screenshots, with a public feed of recent scans searchable by domain, IP, ASN or favicon hash.
