@@ -768,6 +768,8 @@ algorithms, knowledgebase and AI technology.
 * [Verify Email](https://verify-email.org) - The fastest and most accurate email verification tool.
 * [VoilaNorbert](https://www.voilanorbert.com) - Find anyone's contact information for lead research or talent acquisition.
 
+* [Xcelcor Email Security Checker](https://xcelcor.com/tools/email-security-checker) - Grades a domain's SPF, DKIM and DMARC live from DNS (A to F) with the exact records to add; free, no sign-up, also a JSON API.
+
 ## [↑](#-table-of-contents) Phone Number Research
 
 * [EmobileTracker.com](https://www.emobiletracker.com/) - a service specifically designed to Track Mobile Number, Location on Google Map including information such as the owner's Name,Location,Country,Telecom provider.
@@ -784,6 +786,7 @@ algorithms, knowledgebase and AI technology.
 * [Truecaller](https://truecaller.com) - Global reverse phone number search.
 * [Twilio](https://www.twilio.com/docs/lookup/v2-api) - Look up a phone numbers carrier type, location, etc. Twilio offers free accounts that come with credits you can use with their API. Each lookup is only ~$0.01-$0.02 typically on US and CAN numbers.
 * [USPhoneBook](https://www.usphonebook.com/) - Reverse phone and address lookups and leading data.
+* [Xcelcor Phone Lookup](https://xcelcor.com/tools/scam-number-lookup) - FTC-backed phone reputation: how often a US/Canada number was reported as unwanted or scam (last 90 days), with complaint topics, states and robocall share. Free, no account required.
 
 ## [↑](#-table-of-contents) Vehicle / Automobile Research
 
