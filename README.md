@@ -1527,6 +1527,7 @@ algorithms, knowledgebase and AI technology.
 
 ## [↑](#-table-of-contents) Social Network Analysis
 
+* [Coactivity](https://github.com/chernistry/coactivity)  - Tests for overlap and lagged correlation in aggregate activity series and builds NetworkX graphs from the results.
 * [Gephi](https://gephi.org) - is an open-source graph and network visualization software.
 * [ORA-LITE](https://www.cmu.edu/casos-center/research/tools/)
 * [Sentinel Visualizer](https://www.fmsasg.com)
