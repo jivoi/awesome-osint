@@ -814,6 +814,7 @@ algorithms, knowledgebase and AI technology.
 
 ## [↑](#-table-of-contents) Company Research
 
+* [Alertadata](https://alertadata.com/explorer/) - Free live explorer for official company registers, public tenders, and public grants with direct links to official government sources.
 * [AllStocksLinks](https://www.allstocks.com/links)
 * [Baltic Firms](https://www.balticfirms.eu/en) - Company search for Lithuania, Latvia and Estonia from the official registers: status, VAT, financial statements, taxes, with a source link on each figure.
 * [Better Business Bureau](https://www.bbb.org)
