@@ -1005,6 +1005,7 @@ algorithms, knowledgebase and AI technology.
 * [Webscore](https://garvit835.github.io/WebScore/) - Enter a website URL to check its legitimacy.
 * [Webscout](https://webscout.io/)  - A Swiss Army knife for scaled intelligence and metadata on IP addresses and domains.
 * [Website Informer](https://website.informer.com)
+* [Website Tech Stack Detector](https://apify.com/mcpkit/tech-stack-detector) - Bulk lookup of the technologies a website uses (open-source Wappalyzer fingerprints) and of the domain's email provider and SaaS services from MX, SPF, DMARC and TXT records.
 * [WebsiteTechMiner.py](https://github.com/cybersader/WebsiteTechMiner-py) - automates gathering website profiling data into a CSV from the "BuiltWith" or "Wappalyzer" API for tech stack information, technographic data, website reports, website tech lookups, website architecture lookups, etc.
 * [WhatIsMyIPAddress](https://whatismyipaddress.com)
 * [Who.is](https://who.is/) - Domain whois information.
