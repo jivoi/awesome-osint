@@ -861,6 +861,7 @@ algorithms, knowledgebase and AI technology.
 * [SEMrush](https://www.semrush.com)
 * [Serpstat](https://serpstat.com)
 * [SpyFu](https://www.spyfu.com)
+* [Tianyancha Company Scraper](https://apify.com/getascraper/tianyancha-company-scraper) - Looks up a Chinese company by name or unified social credit code and returns its legal representative, registered capital, status, shareholders and executives. Paid per result, with free monthly credit on Apify.
 * [Tracxn](https://tracxn.com) - Search information about a company such as acquisitions, investors, people, research, etc
 * [UniCourt](https://unicourt.com/) - Limited free searches, premium data upsell. Nationwide search of 100 million+ United States court cases.
 * [Vault](https://www.vault.com) - Well-known ranking of largest United States Corporations.
