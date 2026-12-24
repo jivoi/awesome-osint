@@ -765,6 +765,7 @@ algorithms, knowledgebase and AI technology.
 * [Toofr](https://www.toofr.com) - Find Anyone’s Email Address in Seconds.
 * [TraceFind](https://tracefind.info) - Uncover the Truth Behind Any Email — Instantly. Scans hundreds of sites for email presence, breaches and more.
 * [user-scanner](https://github.com/kaifcodec/user-scanner) - Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not.
+* [VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report) - Free email lookup in infostealer logs, also for usernames, domains and IPs. No account needed; free API.
 * [Verify Email](https://verify-email.org) - The fastest and most accurate email verification tool.
 * [VoilaNorbert](https://www.voilanorbert.com) - Find anyone's contact information for lead research or talent acquisition.
 
