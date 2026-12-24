@@ -867,6 +867,7 @@ algorithms, knowledgebase and AI technology.
 * [WhiteIntel](https://whiteintel.dev) - Free corporate and offshore ownership graph: trace a company to its beneficial owners across 31 public registries (Companies House, GLEIF, ICIJ Offshore Leaks, OpenSanctions, SEC EDGAR), with sanctions screening and fully cited dossiers. Queryable by AI agents over MCP.
 * [Xing](https://www.xing.com)
 * [YouControl](https://youcontrol.com.ua/en/)
+* [Tenderline.uk](https://tenderline.uk/) - UK public procurement intelligence covering Find a Tender and Contracts Finder notices, contracting authority and winning supplier profiles, lot-level competition, and a hosted read-only OAuth 2.1 MCP server ([guide](https://tenderline.uk/ai-assistant)).
 
 ## [↑](#-table-of-contents) Job Search Resources
 
