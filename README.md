@@ -1168,7 +1168,7 @@ algorithms, knowledgebase and AI technology.
 * [Aleph](https://github.com/Belluxx/Aleph) - Download satellite imagery, Street View photos, 3D models, buildings and elevation for any area or point on Earth. No API keys required.
 * [Apify's Google Maps Scraper](https://apify.com/compass/crawler-google-places)
 * [ArcGIS](https://livingatlas.arcgis.com/en/browse/)
-* [Astrid Deck](https://github.com/ankurCES/astrid-os) - Open-source Mac app that maps and searches Wi-Fi survey logs (WiGLE CSV) in 3D. Works offline and never transmits; an optional Pixel 3a system collects the data.
+* [Astrid Deck](https://github.com/ankurCES/astrid-os) - See in 3D how the survey unfolded instead of reading rows in a spreadsheet - WiGLE CSV files.
 * [Atlas](https://atlas.co)
 * [Baidu Maps](https://map.baidu.com/)
 * [Batchgeo](https://batchgeo.com)
