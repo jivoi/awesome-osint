@@ -1113,6 +1113,7 @@ algorithms, knowledgebase and AI technology.
 * [Insecam](https://insecam.org/) - Live cameras directory
 * [Internet Archive: Open Source Videos](https://archive.org/details/opensource_movies)
 * [Metatube](https://www.metatube.com)
+* [NoSub M3U8 Inspector & VOD Checker](https://nosubapp.com/m3u8-inspector) - Free browser-based HLS/M3U8 playlist inspector and availability checker for public Twitch and Kick VODs (no login required).
 * [Tubuep](https://github.com/bibanon/tubeup) - Downloads online videos via yt-dlp, then reuploads them to the Internet Archive for preservation. Note: if you would like to archive comments too, you need to install version 0.0.33 and use the --get-comments flag, however you will still have the new yt-dlp fixes and features, but existing tubeup bugs cannot be fixed, unless you do manual work.
 * [Veoh](https://www.veoh.com)
 * [Video Stabilization Methods](https://github.com/yaochih/awesome-video-stabilization)
