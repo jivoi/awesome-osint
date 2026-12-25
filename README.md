@@ -1254,6 +1254,7 @@ algorithms, knowledgebase and AI technology.
 * [DPA International](https://www.dpa-international.com)
 * [Euronews](https://www.euronews.com)
 * [Factiva](https://www.dowjones.com/factiva)
+* [FinHot](https://finhot.wangdada8208.xyz/en) - Free bilingual China and global financial news intelligence with ranked hot topics, daily/weekly briefings, RSS feeds, a read-only REST API (OpenAPI), and a remote MCP server with no API key required.
 * [France24](https://www.france24.com)
 * [Google News](https://news.google.com)
 * [Google News Print Archive](https://news.google.com/newspapers)
