@@ -958,6 +958,7 @@ algorithms, knowledgebase and AI technology.
 * [IPVoid](https://www.ipvoid.com) - IP address toolset.
 * [ISP.Tools](https://www.isp.tools) - Is a free platform offering network diagnostic tools (ping, traceroute, MTR, DNS, WHOIS, HTTP, etc.) tailored for ISPs and infrastructure professionals.
 * [Kloth](https://www.kloth.net/services)
+* [Lookalike Watch Checker](https://lookalikewatch.com/tools/lookalike-domain-checker) - Lists registered typosquats, homoglyphs, combosquats and TLD swaps of a domain, and shows which resolve or have MX records. Free, all results shown, no account.
 * [Majestic](https://majestic.com) - Find out who links to your website.
 * [Mark Monitor WHOIS](https://whois-webform.markmonitor.com/whois/) - Displays domain registration information.
 * [MaxMind](https://www.maxmind.com)
