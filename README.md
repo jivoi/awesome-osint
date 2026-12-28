@@ -651,6 +651,7 @@ algorithms, knowledgebase and AI technology.
 * [Google Groups](https://groups.google.com)
 * [Linkedin Groups](https://www.linkedin.com)
 * [Ning](https://www.ning.com)
+* [Spotter HN Search](https://meetspotter.com/tools/hacker-news-search) - Search Hacker News by keyword, date and points, with a filter for posts asking for a tool.
 * [Yahoo Groups](https://groups.yahoo.com)
 
 ## [↑](#-table-of-contents) Username Check
