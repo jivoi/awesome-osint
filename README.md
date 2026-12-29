@@ -1644,6 +1644,7 @@ algorithms, knowledgebase and AI technology.
 * [LinkScope](https://accentusoft.com/) - LinkScope is an open source intelligence (OSINT) graphical link analysis tool and automation platform for gathering and connecting information for investigative tasks.
 * [Maltego](https://www.maltego.com/) - Maltego is an open source intelligence (OSINT) and graphical link analysis tool for gathering and connecting information for investigative tasks.
 * [Mozilla HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Observatory⁩ enhances web security by analyzing compliance with best security practices.
+* [mThreads](https://github.com/dipanshwave/mThreads) - Free, open-source desktop link analysis tool for Windows and Linux. Runs 70 transforms (DNS, certificate transparency, WHOIS/RDAP, usernames, GitHub and more, most with no API key), attaches photos, documents and social profiles to people, and opens Maltego .mtgx files.
 * [Obsidian](https://obsidian.md) - Knowledge base and note-taking tool ideal for OSINT case management.
 * [OpenGraph Intel (OGI)](https://github.com/khashashin/ogi) - Open Source Link Analysis & OSINT Framework. AI Powered Investigation Tool
 * [OpenRefine](https://github.com/OpenRefine) - Free & open source power tool for working with messy data and improving it.
