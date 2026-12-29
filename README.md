@@ -545,6 +545,7 @@ algorithms, knowledgebase and AI technology.
 ### [↑](#-table-of-contents) Telegram
 
 * [CCTV](https://github.com/IvanGlinkin/CCTV) - Close-Circuit Telegram Vision revolutionizes location tracking with its open-source design and Telegram API integration. Offering precise tracking within 50-100 meters, users can monitor others in real-time for logistics or safety, redefining how we navigate our surroundings.
+* [CloseTG Channels](https://channels.closetg.cc/) - Free, no-login web search and Markdown/JSON/MCP endpoints (`llms.txt`) across 98,000+ Chinese public Telegram channels and 7-day full-text posts.
 * [GroupDa](https://groupda.com/telegram/group/search) - Can be used for Searching Telegram Channels. Search by Category, Countries and Language.
 * [Maltego Telegram](https://github.com/vognik/maltego-telegram) - Rich Set of Entities & Transforms for OSINT on Telegram with Maltego.
 * [QuSou](https://qusou.app/) - Search 288K+ public Chinese and global Telegram channels/groups and 54.9M+ indexed posts; free, no login; publishes an 18,270-row CC BY 4.0 open dataset.
