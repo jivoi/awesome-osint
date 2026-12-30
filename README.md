@@ -5,7 +5,6 @@
 A curated list of amazingly awesome open source intelligence tools and resources.
 [Open-source intelligence (OSINT)](https://en.wikipedia.org/wiki/Open-source_intelligence) is intelligence collected from publicly available sources.
 In the intelligence community (IC), the term "open" refers to overt, publicly available sources (as opposed to covert or clandestine sources). 
-<img width="1871" height="929" alt="image" src="https://github.com/user-attachments/assets/41d20ecd-aa08-4082-b919-6005dccdd3a0" />
 
 This list is to help all of those who are into Cyber Threat Intelligence (CTI), threat hunting, or OSINT. From beginners to advanced. 
 
