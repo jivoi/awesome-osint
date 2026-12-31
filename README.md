@@ -1197,6 +1197,7 @@ algorithms, knowledgebase and AI technology.
 * [Here](https://here.com)
 * [Hyperlapse](https://github.com/TeehanLax/Hyperlapse.js)
 * [Inspire Geoportal](https://inspire-geoportal.ec.europa.eu)
+* [Intel Mapper](https://intelmapper.com) - Live OSINT conflict map with sourced, geolocated events and daily front-line changes.
 * [Instant Google Street View](https://www.instantstreetview.com)
 * [InstantAtlas](https://www.instantatlas.com)
 * [KartaView](https://kartaview.org/map/)
