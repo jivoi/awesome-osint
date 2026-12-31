@@ -1608,7 +1608,7 @@ algorithms, knowledgebase and AI technology.
 
 ## [↑](#-table-of-contents) Agentic and LLM OSINT Tools
 
-* List your Agentic and LLM OSINT tools here
+* [Actual Armor](https://actualarmor.com/solutions/) - AI agents that check domains, look-alike domains, companies, claims and posts against public sources and link the source of every finding. Web UI and MCP server. Account required: welcome credit, then pay per run.
 
 ## [↑](#-table-of-contents) Maritime
 
