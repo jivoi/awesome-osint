@@ -988,6 +988,7 @@ algorithms, knowledgebase and AI technology.
 * [SmallSEOTools](https://smallseotools.com)
 * [Squatm3gator](https://github.com/david3107/squatm3gator) - Enumerate available domains generated modifying the original domain name through different cybersquatting techniques
 * [StatsCrop](https://www.statscrop.com)
+* [Sumlator](https://sumlator.com) - Open raw web stack search engine (HTML, HTTP headers, body, tech fingerprints, paths), multi-source domain rankings, reverse IP/ownership graphs, Common Crawl backlinks, and zero-auth REST API / MCP server.
 * [tenant.fyi](https://tenant.fyi) - Find the Microsoft 365 / Entra ID tenant behind a domain, search tenants by name, and list every domain in a tenant.
 * [TinyScan](https://www.tiny-scan.com) - Another powerful URL scan tool that provides comprehensive information about any given URL. Get insights into IP address, location, screenshots, technology stack, performance metrics, and more.
 * [TracerouteVisualizer](https://kriztalz.sh/traceroute-visualizer/) - An online tool that displays your mtr / traceroute / flyingroutes output on a map for visual analysis.
