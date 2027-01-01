@@ -1184,6 +1184,7 @@ algorithms, knowledgebase and AI technology.
 * [DualMaps](https://www.mapchannels.com/dualmaps7/map.htm)
 * [Esri](https://www.esri.com)
 * [Flash Earth](https://www.flashearth.com)
+* [GeoBrief Pro](https://geobrief.pro) - Browser-based 3D map presentation studio for sequencing verified geolocation findings, terrain overlays, animated routes, and floating evidence dossiers.
 * [GeoGig](https://geogig.org)
 * [GeoInfer](https://geoinfer.com) - Image geolocation tool, no EXIF data required.
 * [ReverseImageLocation](https://reverseimagelocation.com) - AI-powered geolocation tool for identifying locations from images.
