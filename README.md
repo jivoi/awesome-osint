@@ -184,6 +184,7 @@ algorithms, knowledgebase and AI technology.
 
 *Search engines that can be used to check if your data's been breached*
 
+* [BreachLedger](https://harbour-tools.github.io/breach-ledger/) - Open-source daily index and local browser vendor CSV screener across 7 official US federal and state data breach portals (CA, TX, WA, OR, DE AGs, SEC 8-K Item 1.05, and HHS OCR HIPAA). Free, no signup.
 * [CheckLeaked](https://checkleaked.cc/) - Check if an email, username or phone appears in a data breach, showing the sources; free searches, developer API and chat bots.
 * [CredenShow](https://credenshow.com/) - Identify your compromised credentials before others do.
 * [HIB Ransomed](https://haveibeenransom.com/) - Because people have the right to know if their data has been leaked.
