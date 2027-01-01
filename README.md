@@ -833,6 +833,7 @@ algorithms, knowledgebase and AI technology.
 * [CorporationWiki](https://www.corporationwiki.com/)
 * [CrunchBase](https://www.crunchbase.com) - Detailed information on startup businesses, with a specific focus on funding sources and funding procedures used by specific businesses. 
 * [Data.com Connect](https://connect.data.com)
+* [Determination Data Statutory Desk](https://determinationdata.com/statutory-desk/?sku=DD-LINTER-149&gate=certificate&src=gh-pr-awesome-osint) - Zero-upload statutory risk screen for companies and counterparties across 56,037 sealed public-record risk keys (US federal liens and debarment, OSHA/EPA/FDA enforcement, UK insolvency); hit/no-hit probe, raw records sold as one-time packs.
 * [EDGAR U.S. Securities and Exchange Commission Filings](https://www.edgar-online.com) - Periodic reports and extensive corporate disclosures from all businesses publicly traded in the United States.
 * [Europages](https://www.europages.co.uk)
 * [Ezilon](https://www.ezilon.com)
