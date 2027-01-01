@@ -452,6 +452,7 @@ algorithms, knowledgebase and AI technology.
 * [MyTweetAlerts](https://www.mytweetalerts.com/) - A tool to create custom email alerts based on Twitter search.
 * [RiteTag](https://ritetag.com)
 * [Tagdef](https://tagdef.com)
+* [The Twitter API](https://thetwitterapi.com) - Unofficial read-only API for public X (Twitter) data: tweet search, profiles, replies, followers and list members as JSON. Free tier, paid plans.
 * [Trends24](https://trends24.in)
 * [TweetAPI Twitter ID Finder](https://tweetapi.com/tools/twitter-id-finder) - Find the user ID behind a Twitter username or profile link, or look up the current username for an ID. Free, no signup.
 * [TweetMap](https://github.com/cga-harvard/Data_Science_Big_Data_Projects/tree/master/scripts/Geotweets)
