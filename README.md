@@ -1610,6 +1610,7 @@ algorithms, knowledgebase and AI technology.
 ## [↑](#-table-of-contents) Agentic and LLM OSINT Tools
 
 * [Actual Armor](https://actualarmor.com/solutions/) - AI agents that check domains, look-alike domains, companies, claims and posts against public sources and link the source of every finding. Web UI and MCP server. Account required: welcome credit, then pay per run.
+* [Liebreich MCP Compliance](https://github.com/Liebreich-Software/liebreich-mcp-compliance) - Zero-dependency CLI and Streamable HTTP MCP server for deterministic EU VIES VAT, GLEIF LEI, DACH Impressum, RDAP, SPF/DMARC/TLS, and B2B entity enrichment with Ed25519-signed reports. MIT open source; 25 free daily calls, optional paid key.
 
 ## [↑](#-table-of-contents) Maritime
 
