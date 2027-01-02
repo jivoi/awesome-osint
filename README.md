@@ -911,6 +911,7 @@ algorithms, knowledgebase and AI technology.
 * [Accuranker](https://www.accuranker.com)
 * [ActiveDNS](https://activedns.net) - Free DNS search to find domains by wildcard, IP/CIDR (reverse IP) or ASN, plus free monthly domain lists. No account needed.
 * [ahrefs](https://ahrefs.com) - A tool for backlink research, organic traffic research, keyword research, content marketing & more.
+* [AllInOneTools Subdomain Checker](https://allinonetools.net/subdomain-checker/) - Free, no sign-up. Finds public subdomains from CT logs and DNS, shows live DNS status and flags dangling CNAMEs. CSV export.
 * [Azure Tenant Resolution by PingCastle](https://tenantresolution.pingcastle.com) - Search for Azure Tenant using its domain name or its ID
 * [Bgpview.io](https://bgpview.io) - The website bgpview.io allows you to look up detailed information about ASNs, IPs, and BGP routes on the internet.
 * [Bing Webmaster Tools](https://www.bing.com/toolbox/webmaster)
